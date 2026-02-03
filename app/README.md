@@ -55,3 +55,141 @@ POST /users/login
 
 Protected Route
 GET /users/me
+
+# FastAPI User Management System (Live Backend)
+
+## Live API
+
+[https://fastapi-user-management-smi8.onrender.com/docs](https://fastapi-user-management-smi8.onrender.com/docs)
+
+You can test all endpoints directly from Swagger UI.
+# Project Overview
+
+This project is a production-style backend system built using FastAPI that implements secure authentication, role-based authorization, and full CRUD operations.
+
+It demonstrates real-world backend engineering practices including:
+
+* JWT-based authentication
+* Role-based access control (Admin/User)
+* Protected API routes
+* Database relationships
+* Ownership-based data access
+* Cloud deployment
+
+This project is designed to reflect how modern backend systems are structured in real applications.
+
+# Architecture 
+
+Authentication vs Authorization separation
+Admin & User roles
+Foreign key relationships
+Secure password hashing
+Token-protected endpoints
+Modular code structure
+
+## Tech Stack
+
+Backend:  FastAPI
+Language: Python
+Database: SQLite
+ORM: SQLAlchemy
+Authentication: JWT (python-jose)
+Password Security: Passlib (pbkdf2_sha256)
+Deployment: Render
+
+
+## Key Features
+ Authentication System
+* User Registration
+* Secure Password Hashing
+* JWT-based Login
+* Token Validation
+
+ Role-Based Access Control
+
+The system supports multiple user roles:
+
+User:
+* Create applications
+* View own applications
+* Update own data
+* Delete own data
+
+Admin:
+* View ALL applications
+* Override ownership restrictions
+
+ Application Management (Full CRUD)
+* Create Application
+* Read Applications
+* Update Application
+* Delete Application
+
+Each application is securely linked to its owner via database relationships.
+
+## API Endpoints
+Authentication :
+POST /users/register
+POST /users/login
+
+Protected User Route:
+GET /users/me
+
+Application Routes (JWT Required):
+
+POST   /applications
+GET    /applications
+PUT    /applications/{id}
+DELETE /applications/{id}
+
+
+##  Running Locally
+Clone Repository -
+git clone https://github.com/VishrutiMurudkar/fastapi-user-management.git
+cd fastapi-user-management
+
+
+Creating Virtual Environment -
+python -m venv venv
+venv\Scripts\activate
+
+Installing Dependencies -
+pip install -r requirements.txt
+
+Run Server -
+uvicorn app.main:app --reload
+
+Visit:
+http://127.0.0.1:8000/docs
+
+# How to Test the System ?
+
+1. Register a user
+2. Login to receive JWT token
+3. Authorize via Swagger
+4. Access protected endpoints
+5. Create and manage applications
+
+
+# What This Project Demonstrates :
+
+This project showcases my ability to:
+
+ Design secure backend systems
+ Implement authentication & authorization
+ Build RESTful APIs
+ Structure scalable backend architecture
+ Deploy production-ready services
+
+
+# Future Improvements
+* PostgreSQL integration
+* Docker containerization
+* CI/CD pipeline
+* Refresh tokens
+* Rate limiting
+
+
+
+# Author
+Vishruti Murudkar
