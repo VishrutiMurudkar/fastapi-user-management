@@ -192,4 +192,21 @@ This project showcases my ability to:
 
 
 # Author
-Vishruti Murudkar
+Vishruti Murudkar,
+
+I built a production-style backend system using FastAPI that implements secure authentication and role-based authorization.
+
+The system uses JWT for login sessions and hashed passwords for security. I designed it with two roles — users and admins — where users can manage their own applications while admins have visibility over all records.
+
+I structured the backend using SQLAlchemy with proper database relationships and implemented full CRUD operations with protected routes.
+
+One key focus was designing ownership-based data access so that users cannot modify others’ data, which reflects real-world backend security practices.
+
+I also deployed the API live on Render, making it publicly testable. This project helped me strengthen my understanding of backend architecture, authentication flows, and production deployment.
+
+One challenge I faced was implementing role-based access securely without breaking the API structure. I had to carefully design the authorization logic so that admins could access all data while regular users were restricted to their own records.
+
+Another learning moment was deploying the backend handling dependencies, environment setup, and ensuring the server started correctly in the cloud environment helped me understand how production deployment differs from local development.
+
+These challenges significantly improved my debugging skills and strengthened my understanding of real-world backend systems.
+
